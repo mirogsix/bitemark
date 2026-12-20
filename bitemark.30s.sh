@@ -14,7 +14,7 @@
 # <swiftbar.refreshOnOpen>true</swiftbar.refreshOnOpen>
 
 # BiteMark — $0, local-first, Bash 3.2-compatible SwiftBar plugin
-# License: MIT | Copyright (c) 2026 mirogsix (mirogsix@gmail.com)
+# License: MIT | Copyright (c) 2026 mirogsix
 # Privacy: Zero network calls, zero telemetry, zero API keys, zero Desktop/Downloads snooping.
 
 # ---------------------------------------------------------------------------
